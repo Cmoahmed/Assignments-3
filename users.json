@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "ali",
+    "age": 3333,
+    "email": "ali@example.com"
+  },
+  {
+    "id": 2,
+    "name": "ahmed",
+    "age": 33334,
+    "email": "ahmed@example.com"
+  },
+  {
+    "id": 3,
+    "name": "sara",
+    "age": 22,
+    "email": "sara@example.com"
+  },
+  {
+    "id": 4,
+    "name": "moha",
+    "age": 27,
+    "email": "user3@email.com"
+  },
+  {
+    "id": 5,
+    "name": "medo",
+    "age": 27,
+    "email": "user34@email.com"
+  },
+  {
+    "id": 6,
+    "name": "medo",
+    "age": 30,
+    "email": "user324@email.com"
+  },
+  {
+    "id": 7,
+    "name": "mada",
+    "age": 30,
+    "email": "user3244@email.com"
+  }
+]
